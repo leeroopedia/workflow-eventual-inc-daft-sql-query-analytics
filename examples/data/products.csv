@@ -1,0 +1,9 @@
+product_id,product_name,category,supplier
+P001,Widget A,Electronics,Supplier X
+P002,Gadget B,Electronics,Supplier Y
+P003,Bolt Pack,Hardware,Supplier Z
+P004,Cable C,Electronics,Supplier X
+P005,Monitor D,Displays,Supplier Y
+P006,Keyboard E,Peripherals,Supplier Z
+P007,Laptop F,Computers,Supplier X
+P008,Mouse G,Peripherals,Supplier Y
